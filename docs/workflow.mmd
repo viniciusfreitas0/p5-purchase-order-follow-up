@@ -1,0 +1,10 @@
+flowchart LR
+    A[Synthetic email-style replies] --> B[Power Query normalize]
+    B --> C[Keep full timeline]
+    B --> D[Select latest update per synthetic order]
+    C --> E[Excel follow-up history]
+    D --> F[Daily queue and overdue review]
+    F --> G[Periodic snapshot]
+    G --> H[Compare with prior snapshot]
+    G --> I[Optional AI summary draft]
+    I --> J[Human verification before use]

@@ -1,0 +1,7 @@
+SyntheticOrderKey,ReplyReceivedAt,StatusText,ReceivedFlag,FollowupMonth,SyntheticCenterKey
+SYN-PO-001,2026-01-05T10:15:00,Estimated delivery window shared,false,2026-01,CENTER-A
+SYN-PO-001,2026-01-08T14:30:00,Partial quantity confirmed,false,2026-01,CENTER-A
+SYN-PO-001,2026-01-20T09:00:00,Order marked received,true,2026-01,CENTER-A
+SYN-PO-002,2026-01-06T11:00:00,Awaiting confirmation,false,2026-01,CENTER-B
+SYN-PO-002,2026-01-14T16:00:00,Revised estimated date recorded,false,2026-01,CENTER-B
+SYN-PO-003,2026-02-02T08:45:00,Status requires human review,false,2026-02,CENTER-C
