@@ -1,26 +1,26 @@
-# Purchase Order Follow-up Tracker
+# Purchase Order Board & Retail Supplier Follow-up
 
-An Excel, Power Query, and Outlook workflow concept for organizing purchase-order status updates from email replies. It brings follow-up work, order timelines, periodic snapshots, and AI-assisted draft summaries into a portfolio case built with synthetic examples.
+An Excel, Power Query, and Outlook workflow concept for organizing purchase-order status updates from fictional electronics supplier email replies and triaging delivery status. It brings follow-up work, order timelines, periodic snapshots, and AI-assisted draft summaries into a portfolio case built with synthetic examples.
 
 ## English
 
 ### Context
 
-Purchase-order updates can arrive through email conversations. This case describes an Excel and Outlook workflow that organizes those replies into follow-up records and views. It is presented as a portfolio case; this README does not assert that every described function is deployed or live.
+Purchase-order updates from fictional electronics suppliers can arrive through email conversations. This case describes an Excel and Outlook workflow that organizes those replies into follow-up records and views. It is presented as a portfolio case; this README does not assert that every described function is deployed or live.
 
 ### Problem
 
-Status updates in separate replies can make it difficult to see the latest follow-up, the conversation history, and which orders need attention. A follow-up process also needs views for overdue orders, month and center filters, workload, and periodic changes.
+Status updates in separate replies can make it difficult to see the latest follow-up, the conversation history, and which orders need attention. A follow-up process also needs views for overdue orders, month and distribution-center filters, workload, and periodic changes.
 
 ### Solution
 
-The workflow combines advanced Excel, Power Query, Outlook, and AI-assisted summaries. Its described features include a daily follow-up sheet and work queue, overdue-order tracking, month and center filters, and a workload view. Power Query consolidation retains the latest follow-up while preserving a conversation timeline per order. Periodic snapshots include per-order summaries, changes since the previous file, received-order classification, and monthly follow-up counts. AI-assisted conversation summaries are drafts for human verification.
+The workflow combines advanced Excel, Power Query, Outlook, and AI-assisted summaries. Its described features include a daily follow-up sheet and work queue, overdue-order tracking, month and distribution-center filters, and a workload view. Power Query consolidation retains the latest follow-up while preserving a conversation timeline per order. Periodic snapshots include per-order summaries, changes since the previous file, received-order classification, and monthly follow-up counts. AI-assisted conversation summaries are drafts for human verification.
 
 ### Data flow and architecture
 
 1. Outlook email replies provide the purchase-order status updates being tracked.
 2. Power Query consolidates the follow-up information by order, retaining its latest follow-up and conversation timeline.
-3. Excel presents the daily sheet and work queue, overdue orders, month and center filters, and workload view.
+3. Excel presents the daily sheet and work queue, overdue orders, month and distribution-center filters, and workload view.
 4. Periodic snapshot files support per-order summaries, comparison with the previous file, received-order classification, and monthly follow-up counts.
 5. AI-assisted conversation summaries are drafted for human review before use.
 
@@ -59,17 +59,17 @@ Atualizações de pedidos de compra podem chegar por conversas de e-mail. Este c
 
 ### Problema
 
-Atualizações de status em respostas separadas podem dificultar a identificação do acompanhamento mais recente, do histórico da conversa e dos pedidos que precisam de atenção. O processo também precisa de visualizações para pedidos atrasados, filtros por mês e centro, carga de trabalho e mudanças periódicas.
+Atualizações de status em respostas separadas podem dificultar a identificação do acompanhamento mais recente, do histórico da conversa e dos pedidos que precisam de atenção. O processo também precisa de visualizações para pedidos atrasados, filtros por mês e centro de distribuição, carga de trabalho e mudanças periódicas.
 
 ### Solução
 
-O fluxo combina Excel avançado, Power Query, Outlook e resumos assistidos por IA. As funcionalidades descritas incluem uma planilha diária e fila de trabalho, acompanhamento de pedidos atrasados, filtros por mês e centro e uma visualização da carga de trabalho. A consolidação no Power Query mantém o acompanhamento mais recente e preserva uma linha do tempo da conversa por pedido. Os snapshots periódicos incluem resumos por pedido, mudanças desde o arquivo anterior, classificação de pedidos recebidos e contagens mensais de acompanhamentos. Os resumos de conversas assistidos por IA são rascunhos para verificação humana.
+O fluxo combina Excel avançado, Power Query, Outlook e resumos assistidos por IA. As funcionalidades descritas incluem uma planilha diária e fila de trabalho, acompanhamento de pedidos atrasados, filtros por mês e centro de distribuição e uma visualização da carga de trabalho. A consolidação no Power Query mantém o acompanhamento mais recente e preserva uma linha do tempo da conversa por pedido. Os snapshots periódicos incluem resumos por pedido, mudanças desde o arquivo anterior, classificação de pedidos recebidos e contagens mensais de acompanhamentos. Os resumos de conversas assistidos por IA são rascunhos para verificação humana.
 
 ### Fluxo de dados e arquitetura
 
 1. As respostas por e-mail no Outlook fornecem as atualizações de status dos pedidos de compra acompanhados.
 2. O Power Query consolida as informações de acompanhamento por pedido, mantendo o acompanhamento mais recente e a linha do tempo da conversa.
-3. O Excel apresenta a planilha diária e a fila de trabalho, os pedidos atrasados, os filtros por mês e centro e a visualização da carga de trabalho.
+3. O Excel apresenta a planilha diária e a fila de trabalho, os pedidos atrasados, os filtros por mês e centro de distribuição e a visualização da carga de trabalho.
 4. Arquivos de snapshot periódicos apoiam resumos por pedido, comparação com o arquivo anterior, classificação de pedidos recebidos e contagens mensais de acompanhamentos.
 5. Os resumos de conversas assistidos por IA são rascunhados para revisão humana antes do uso.
 
@@ -102,4 +102,4 @@ Um roteiro local pode usar as respostas sintéticas incluídas, consolidá-las p
 
 ---
 
-**Portfolio / Portfólio:** [https://viniciusfreitas0.github.io/](https://viniciusfreitas0.github.io/) · **LinkedIn:** [https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/](https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/)
+**Portfolio / Portfólio:** [https://viniciusfreitas0.github.io/](https://viniciusfreitas0.github.io/) · [English version](https://viniciusfreitas0.github.io/?lang=en) · **LinkedIn:** [https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/](https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/)
